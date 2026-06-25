@@ -1,18 +1,89 @@
-# React + Vite
+# AI Resume Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An AI-powered Resume Assistant that helps job seekers optimize their resumes, analyze job descriptions, improve ATS compatibility, and generate professional cover letters.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Generate ATS-friendly cover letters
+* Analyze resumes against job descriptions
+* Resume improvement suggestions
+* Keyword matching and gap analysis
+* ATS score estimation
+* Clean and responsive user interface
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### Frontend
 
-Note: This will impact Vite dev & build performances.
+* React.js
+* Vite
+* Tailwind CSS
 
-## Expanding the Oxlint configuration
+### AI Integration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+* Hugging Face Inference API
+* Meta Llama 3.1 8B Instruct
+
+## How It Works
+
+1. Enter the company name.
+2. Select experience level and tone.
+3. Paste the job description.
+4. Paste your current resume.
+5. Click Generate.
+6. Receive:
+
+   * Professional cover letter
+   * Resume improvement suggestions
+   * Keyword analysis
+   * ATS score estimation
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+```
+
+Navigate to the project:
+
+```bash
+cd ResumeBuilder
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Deployment
+
+The application is deployed using Vercel's free Hobby plan.
+
+## Built For Digital Heroes
+
+This project was created as part of the Digital Heroes Custom Software Developer Trial Task.
+
+Requirements satisfied:
+
+* Working application
+* Built for Digital Heroes button linking to https://digitalheroesco.com
+* Developer name and email visible
+* Deployed on Vercel
+* Public GitHub repository
+* Added to personal portfolio
+* ₹0 spent using free tools
+
+## Author
+
+**Vikas Boddu**
+
+Email: [vikas934776@gmail.com](mailto:vikas934776@gmail.com)
