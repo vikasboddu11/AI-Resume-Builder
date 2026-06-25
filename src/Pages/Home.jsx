@@ -51,9 +51,12 @@ function Home() {
         currentResume: ''
     })
     const [coverLetter, setCoverLetter] = useState('');
+    const [loading, setLoading] = useState(false);
+    const [error, setError] = useState(null);
+
 
     const generateCoverLetter = async () => {
-
+        setLoading(true);
         const prompt = `
 You are an expert Resume Writer, ATS Specialist, and Career Coach.
 
@@ -190,9 +193,15 @@ Suggestions:
             const result = data.choices[0].message.content;
             setCoverLetter(result);
             console.log("GENERATED COVER LETTER:", result);
+            if (result) {
+                setError(null);
+            }
 
         } catch (error) {
             console.error("Error:", error);
+            setError("Failed to generate cover letter. Please try again.");
+        } finally {
+            setLoading(false);
         }
     };
 
@@ -268,6 +277,21 @@ Suggestions:
                                 <p>Results will appear here after generation.</p>
                             </div>
                         )}
+                        {
+                            loading && (
+                                <div className="flex items-center justify-center gap-2">
+                                    <div className="h-5 w-5 animate-spin rounded-full border-2 border-indigo-600 border-t-transparent"></div>
+                                    <span>Generating...↻</span>
+                                </div>
+                            )
+                        }
+                        {
+                            error && (
+                                <div className="mt-4 rounded-xl border border-red-300 bg-red-50 px-4 py-3 text-red-700 shadow-sm">
+                                    ❌ {error}
+                                </div>
+                            )
+                        }
                     </div>
                 </div>
             </div>
