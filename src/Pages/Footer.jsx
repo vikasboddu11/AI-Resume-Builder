@@ -50,21 +50,6 @@ function Footer() {
                             vikas934776@gmail.com
                         </a>
 
-                        <a
-                            href="https://digitalheroesco.com"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="!no-underline flex items-center gap-2 text-white bg-indigo-500 hover:bg-indigo-600 px-6 py-3 rounded-full font-semibold transition hover:scale-105"
-                        >
-
-                            Built for Digital Heroes
-
-                            <span>
-                                ↗
-                            </span>
-
-                        </a>
-
                     </div>
 
                     <div className="mt-10 pt-6 border-t border-white/20 text-center">
